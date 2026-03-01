@@ -1,0 +1,11 @@
+{
+    "name": "knowledge-vault",
+    "description": "智能个人知识库 Skill。将互联网文章、社媒帖子一键保存为结构化 Markdown，AI 自动提炼核心要点、分类打标、智能归档。支持飞书与 Obsidian 兼容格式，构建你的第二大脑。",
+    "version": "2.0.0",
+    "author": {
+        "name": "bluffer123"
+    },
+    "homepage": "https://github.com/bluffer123/knowledge-vault",
+    "keywords": ["knowledge-base", "article-saver", "markdown", "ai-tagging", "obsidian", "feishu"],
+    "license": "MIT"
+}

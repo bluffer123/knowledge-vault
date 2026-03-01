@@ -1,0 +1,8 @@
+{
+  "skills": {
+    "knowledge-vault": {
+      "locked": false,
+      "default_enabled": true
+    }
+  }
+}
